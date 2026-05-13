@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pastelería Dulce Encanto</title>
+</head>
+<body>
+
+    <header>
+        <h1>Pastelería Dulce Encanto</h1>
+        <p>Los mejores postres y pasteles artesanales</p>
+
+        <nav>
+            <a href="#inicio">Inicio</a> |
+            <a href="#productos">Productos</a> |
+            <a href="#nosotros">Nosotros</a> |
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <section id="inicio">
+        <h2>Bienvenidos</h2>
+        <p>
+            En Dulce Encanto elaboramos tortas, cupcakes,
+            galletas y postres con ingredientes frescos
+            y mucho amor.
+        </p>
+
+        <img src="pastel.jpg" alt="Pastel principal" width="400">
+    </section>
+
+    <hr>
+
+    <section id="productos">
+        <h2>Nuestros Productos</h2>
+
+        <table border="1" cellpadding="10">
+            <tr>
+                <th>Producto</th>
+                <th>Descripción</th>
+                <th>Precio</th>
+            </tr>
+
+            <tr>
+                <td>Torta de Chocolate</td>
+                <td>Bizcocho suave con crema de chocolate</td>
+                <td>S/ 45</td>
+            </tr>
+
+            <tr>
+                <td>Cupcakes</td>
+                <td>Paquete de 6 cupcakes variados</td>
+                <td>S/ 20</td>
+            </tr>
+
+            <tr>
+                <td>Cheesecake</td>
+                <td>Cheesecake de fresa artesanal</td>
+                <td>S/ 35</td>
+            </tr>
+        </table>
+    </section>
+
+    <hr>
+
+    <section id="nosotros">
+        <h2>Sobre Nosotros</h2>
+
+        <p>
+            Somos una pastelería dedicada a crear
+            experiencias dulces para cada ocasión especial.
+        </p>
+    </section>
+
+    <hr>
+
+    <section id="contacto">
+        <h2>Contacto</h2>
+
+        <form action="guardar.php" method="POST">
+
+            <label>Nombre:</label><br>
+            <input type="text" name="nombre"><br><br>
+
+            <label>Correo:</label><br>
+            <input type="email" name="correo"><br><br>
+
+            <label>Mensaje:</label><br>
+            <textarea name="mensaje"></textarea><br><br>
+
+            <input type="submit" value="Enviar">
+        </form>
+    </section>
+
+    <hr>
+
+    <footer>
+        <p>© 2026 Pastelería Dulce Encanto</p>
+    </footer>
+
+</body>
+</html>
